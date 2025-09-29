@@ -1,9 +1,9 @@
 # 1, explain命令的各个字段解释
 关键字段：
     type  
-          ✅ 优秀: system, const, eq_ref, ref
-          ⚠️ 可接受: range, index_merge
-          🔴 需要优化: index（全索引扫描）, ALL（全表扫描）
+         1.  ✅ 优秀: system, const, eq_ref, ref
+         2.  ⚠️ 可接受: range, index_merge
+         3. 🔴 需要优化: index（全索引扫描）, ALL（全表扫描）
     extra
     rows
     key
