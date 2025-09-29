@@ -1,13 +1,13 @@
 # 1, explain命令的各个字段解释
 关键字段：  
-    type    
-         1.  ✅ 优秀: system, const, eq_ref, ref  
-         2.  ⚠️ 可接受: range, index_merge  
-         3. 🔴 需要优化: index（全索引扫描）, ALL（全表扫描）  
-    extra
-    rows
-    key
-    filtered
+    type    查询方式
+* ✅ 优秀: system, const, eq_ref, ref  
+* ⚠️ 可接受: range, index_merge  
+* 🔴 需要优化: index（全索引扫描）, ALL（全表扫描）  
+    extra  数据处理方式
+    rows   扫描行数
+    key    实际使用的索引
+    filtered 引擎返回的数据100条，过滤后剩下的数据的百分比20，即剩下数据为100*20% = 20条
 ## extra字段的意义是啥
     索引相关
     Using index
