@@ -1,6 +1,7 @@
 # 1, explain命令的各个字段解释
 关键字段：
-    type  ✅ 优秀: system, const, eq_ref, ref
+    type  
+          ✅ 优秀: system, const, eq_ref, ref
 
           ⚠️ 可接受: range, index_merge
 
