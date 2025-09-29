@@ -2,8 +2,8 @@
 ## extra字段的意义是啥
     索引相关
     Using index
-    Using index condition
-    Using where                                                   ----  中优先级   
+    Using index condition （用到了联合索引的一部分查找，另一部分在索引树上过滤）
+    Using where （先走索引查找，然后在服务层过滤， 可以通过联合索引优化到Using index condition）   ----  中优先级   
     排序相关
     Using filesort  （order by后面的字段需要添加索引）              ----  高优先级   
     Using temporary  （distinct使用覆盖索引优化，避免临时表的产生）  ----  高优先级
