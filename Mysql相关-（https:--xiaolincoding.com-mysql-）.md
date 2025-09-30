@@ -35,7 +35,7 @@
 
 # 3，mysql架构图
 ![alt](https://cdn.xiaolincoding.com/gh/xiaolincoder/mysql/sql%E6%89%A7%E8%A1%8C%E8%BF%87%E7%A8%8B/mysql%E6%9F%A5%E8%AF%A2%E6%B5%81%E7%A8%8B.png)
-## 1，一条sql的执行
+## 3.1，一条sql的执行
 连接器：建立连接，管理连接、校验用户身份；<br>
 查询缓存：查询语句如果命中查询缓存则直接返回，否则继续往下执行。MySQL 8.0 已删除该模块；<br>
 解析器：解析SQL，通过解析器对 SQL 查询语句进行词法分析、语法分析，然后构建语法树，方便后续模块读取表名、字段、语句类型；<br>
