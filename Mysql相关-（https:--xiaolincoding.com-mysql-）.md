@@ -43,3 +43,8 @@
 >预处理阶段：检查表或字段是否存在；将 select * 中的 * 符号扩展为表上的所有列<br>
 >优化阶段：基于查询成本的考虑， 选择查询成本最小的执行计划；<br>
 >执行阶段：根据执行计划执行 SQL 查询语句，从存储引擎读取记录，返回给客户端；<br>
+
+# 4，一行记录的存储
+![alt](https://cdn.xiaolincoding.com/gh/xiaolincoder/mysql/row_format/COMPACT.drawio.png)
+> 变长列表和NULL列表倒序存放
+> compact 紧凑排列（页溢出时存放768前缀+指针） dynamic （页溢出直接存放指针20字节） compressed（压缩整个数据页）
