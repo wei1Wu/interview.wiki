@@ -32,3 +32,6 @@
  count(*) <br>
  聚簇索引和索引数据分离 <br>
  myslam不支持事务，查询的时候不需要通过mvcc，直接从索引找到数据位置，然后读取数据速度更快   
+
+# 3，mysql架构图
+![alt](https://cdn.xiaolincoding.com/gh/xiaolincoder/mysql/sql%E6%89%A7%E8%A1%8C%E8%BF%87%E7%A8%8B/mysql%E6%9F%A5%E8%AF%A2%E6%B5%81%E7%A8%8B.png)
